@@ -17,7 +17,7 @@
   "facebook": "https://www.facebook.com/share/1Hg3eoNQ79/",
   "tiktok": "https://www.tiktok.com/@an.communication?_r=1&_t=ZS-98PPjSldcxw",
   "phone": "01851-371442",
-  "hours": "11:00 AM – ",
+  "hours": "11:00 AM – 9:00 PM",
   "closed": "Monday closed",
   "address": "Maridian Kahinoor City, Level-5, Shop no-535,, Chittagong, Bangladesh"
  },
@@ -290,7 +290,7 @@
   "area": "CA",
   "maps": "https://maps.app.goo.gl/yRUZYbHh5bhHxqwQA",
   "facebook": "https://www.facebook.com/profile.php?id=100081558429437",
-  "tiktok": "https://www.tiktok.com/@vivo.experience.s?_r=  1&_t=ZS-988UUjdhocm",
+  "tiktok": "https://www.tiktok.com/@vivo.experience.s?_r=1&_t=ZS-988UUjdhocm",
   "phone": "01777-225812",
   "hours": "9:00 AM – ",
   "closed": "Friday closed",
@@ -321,11 +321,11 @@
  "BDD00067999": {
   "name": "vivo Brandshop - D44 - Bhuiyan Telecom-Brahmanbaria",
   "area": "CA",
-  "maps": "https://www.facebook.com/share/g/19QerN9wTy/",
-  "facebook": "https://www.facebook.com/share/1HWooXsCWj/",
-  "tiktok": "https://vt.tiktok.com/ZSptPynp1/",
+  "maps": "https://share.google/JJiCLc43YiEevV8uL",
+  "facebook": "https://www.facebook.com/share/g/1DqDYT3kuj/",
+  "tiktok": "https://www.tiktok.com/@rupomofficial5?_r=1&_t=ZS-9C3Qu3DUNc2",
   "phone": "01704-721873",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 9:30 PM",
   "closed": "Friday closed",
   "address": "02 no, Zila Porishad Market ,T A Rd,B-baria 3400."
  },
@@ -418,7 +418,7 @@
   "address": "Shop no B-29, 1st floor, Ataturk School Market, dagonbhuiya, Feni."
  },
  "BDD00072702": {
-  "name": "vivo Brandshop - D44 - Zinath Telecom-  Bijoynagar",
+  "name": "vivo Brandshop - D44 - Zinath Telecom- Bijoynagar",
   "area": "CA",
   "maps": "https://maps.app.goo.gl/giUTfP75c93py7a17",
   "facebook": "https://www.facebook.com/profile.php?id=61586651724284",
@@ -508,11 +508,11 @@
  "BDD00072404": {
   "name": "vivo Brandshop - E14 - Yeasin Telecom - Ramgonj",
   "area": "CA",
-  "maps": "https://maps.app.goo.gl/8hEw1VoWHQVGhAHU8",
-  "facebook": "https://www.facebook.com/share/1EypoThy3o/",
-  "tiktok": "https://www.tiktvok.com/@user6943778100587?_r=1&_t=ZS-9BTo4a50SJx",
+  "maps": "https://maps.app.goo.gl/2Z2LTi7QH3FCY1eKA",
+  "facebook": "https://www.facebook.com/share/18JT9swuui/",
+  "tiktok": "https://tiktok.com/@user6943778100587",
   "phone": "01623-904065",
-  "hours": "9:46 AM – ",
+  "hours": "9:46 AM – 9:00 PM",
   "closed": "Friday closed",
   "address": "Sonaimuri Road, Ramgonj, Laxmipur."
  },
@@ -547,7 +547,7 @@
   "phone": "01612-454576",
   "hours": "10:00 AM – ",
   "closed": "Friday closed",
-  "address": "1st floor, 44 no, Korimullah market, Sylhet  3100"
+  "address": "1st floor, 44 no, Korimullah market, Sylhet 3100"
  },
  "BDD049067": {
   "name": "(BS) Dreamtel (Karim Ullah)",
@@ -558,7 +558,7 @@
   "phone": "01716-337020",
   "hours": "11:00 AM – ",
   "closed": "Friday closed",
-  "address": "2nd Floor, Karimullah Market, 10, Sylhet  3100"
+  "address": "2nd Floor, Karimullah Market, 10, Sylhet 3100"
  },
  "BDD049123": {
   "name": "(BS) Jom Jom Mobile (Bandar)",
@@ -602,7 +602,7 @@
   "phone": "01303-667243",
   "hours": "10:00 AM – ",
   "closed": "Friday closed",
-  "address": "Ground Floor of Hotel Omor, Major ekbal road, Sunamganj  3000"
+  "address": "Ground Floor of Hotel Omor, Major ekbal road, Sunamganj 3000"
  },
  "BDD066308": {
   "name": "(BS) S World Telecom (Karimullah)",
@@ -663,10 +663,10 @@
   "name": "(BS) Bismillah Telecom (Chatak)",
   "area": "ST",
   "maps": "https://maps.app.goo.gl/5aj5VAK5LABLrVSHA",
-  "facebook": "https://www.tiktok.com/@bismillahtelecom677?_r=1&_t=ZS-9BTjYGl5Zuk",
+  "facebook": "https://www.facebook.com/share/1ABJbRo15q/",
   "tiktok": "https://www.tiktok.com/@bismillahtelecom677?_r=1&_t=ZS-9BTjYGl5Zuk",
   "phone": "01741-707163",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Friday closed",
   "address": "Mehtaj Shopping city, Kalibari Rd, Chatok 3080"
  },
@@ -780,17 +780,6 @@
   "closed": "Open 7 days",
   "address": "Navy hospital gate navy walfare building, Sailors Colony 2 Road, chittagong"
  },
- "BDD066290": {
-  "name": "vivo Brand Shop - Mobi Hub",
-  "area": "CM",
-  "maps": "https://maps.app.goo.gl/iTtEvxuj6At2yJWb9?g_st=ic",
-  "facebook": "https://www.facebook.com/share/1EGyYKDUfq/",
-  "tiktok": "https://www.tiktok.com/@vivo.brandshop.mo?_r=1&_t=ZS-98BcDbOT2mo",
-  "phone": "",
-  "hours": "",
-  "closed": "",
-  "address": ""
- },
  "BDD046359": {
   "name": "vivo Brand Shop - B31 - Sumi Telecom",
   "area": "CM",
@@ -809,7 +798,7 @@
   "facebook": "https://www.facebook.com/profile.php?id=61574963537362",
   "tiktok": "https://tiktok.com/@fahid1517",
   "phone": "01874-388880",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 9:30 PM",
   "closed": "Friday closed",
   "address": "Abu Torab Beribandh Road, Bartakia,Mirsarai, Chittagong Division, Bangladesh"
  },
@@ -842,7 +831,7 @@
   "facebook": "https://www.facebook.com/share/1BEMVEfizA/",
   "tiktok": "https://www.tiktok.com/@fantasy.mobile.ma?_r=1&_t=ZS-98ZPX5gZ39p",
   "phone": "01712-744892",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Friday closed",
   "address": "namar Bazar,Shittakundo chittagong"
  },
@@ -852,10 +841,10 @@
   "maps": "https://maps.app.goo.gl/KH3nCyRXFsF34zc58",
   "facebook": "https://www.facebook.com/share/19HUNgs1dc/",
   "tiktok": "https://www.tiktok.com/@intecom.shopees?_r=1&_t=ZS-98NqCUj2GS9",
-  "phone": "",
-  "hours": "",
-  "closed": "",
-  "address": ""
+  "phone": "01819-900533",
+  "hours": "10:30 AM – 10:00 PM",
+  "closed": "Tuesday closed",
+  "address": "Sanmar ocean city 4th floor sanmar Market Chittagong"
  },
  "BDD00071506": {
   "name": "vivo Brand Shop - A11 - Micron",
@@ -1031,7 +1020,7 @@
   "phone": "01825-080303",
   "hours": "10:30 AM – ",
   "closed": "Open 7 days",
-  "address": "Al Amin shopping complex, Lohagara,  Chattogram"
+  "address": "Al Amin shopping complex, Lohagara, Chattogram"
  },
  "BDD00071584": {
   "name": "vivo Brand Shop - C13 - Mobile Gallery",
@@ -1042,7 +1031,7 @@
   "phone": "01970-502739",
   "hours": "10:30 AM – ",
   "closed": "Open 7 days",
-  "address": "Hazari Shopping complex,  Dohazari, Chattogram"
+  "address": "Hazari Shopping complex, Dohazari, Chattogram"
  },
  "BDD056858": {
   "name": "vivo Brand Shop - C13 - Enhanced Tech",
@@ -1104,9 +1093,9 @@
   "area": "CM",
   "maps": "https://maps.app.goo.gl/h21coYRTg6NXwdVk8",
   "facebook": "https://www.facebook.com/share/14iiREjvHcC/",
-  "tiktok": "https://www.facebook.com/share/1CLvSbLLAp/",
+  "tiktok": "https://www.tiktok.com/@mobileworld2015?_r=1&_t=ZS-9AS9dn3J29a",
   "phone": "01991-193945",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Friday opens after 3:00 PM",
   "address": "Ground Floor, Hotel Alin Park, Holiday More, Main Road, Cox's Bazar"
  },
@@ -1115,7 +1104,7 @@
   "area": "DS",
   "maps": "https://maps.app.goo.gl/6ZzDbxqxXzUK3Ua58",
   "facebook": "https://www.facebook.com/share/1La3GjjeGv/",
-  "tiktok": "https://www.tiktok.com/@kazol.telecom?_r=1 &_t=ZS-9890TDd716C",
+  "tiktok": "https://www.tiktok.com/@kazol.telecom?_r=1&_t=ZS-9890TDd716C",
   "phone": "01973-043744",
   "hours": "10:00 AM – ",
   "closed": "Open 7 days",
@@ -1192,7 +1181,7 @@
   "area": "DS",
   "maps": "https://maps.app.goo.gl/P9XMJ48mkqoJcQQJ6",
   "facebook": "https://www.facebook.com/share/1CSjrhafRS/",
-  "tiktok": "https://www.tiktok.com/@teleforce1?_r=1&_t= ZS-989hMTLLu8f",
+  "tiktok": "https://www.tiktok.com/@teleforce1?_r=1&_t=ZS-989hMTLLu8f",
   "phone": "01833-335499",
   "hours": "10:30 AM – ",
   "closed": "Friday closed",
@@ -1212,11 +1201,11 @@
  "BDD00073078": {
   "name": "(BS) Vivo Rampura",
   "area": "DS",
-  "maps": "https://maps.app.goo.gl/GbZ4i6GcVcvxzmUz5",
-  "facebook": "https://www.facebook.com/share/1KV65V3LXx/",
-  "tiktok": "https://www.facebook.com/share/1ESEGKwS1P/",
+  "maps": "https://maps.app.goo.gl/Yb8mbT6VSgduXxXNA",
+  "facebook": "https://www.facebook.com/share/1Lq7W8iwVM/",
+  "tiktok": "https://www.tiktok.com/@vivo.rampura.bran?_r=1&_t=ZS-9C3TTgPu5hu",
   "phone": "01969-715522",
-  "hours": "10:30 AM – ",
+  "hours": "10:30 AM – 8:30 PM",
   "closed": "Open 7 days",
   "address": "5/1 West rampura Dit road Dhaka"
  },
@@ -1340,17 +1329,6 @@
   "hours": "10:00 AM – ",
   "closed": "Sunday closed",
   "address": "Shop no : 5/10, Level 4, Eastern plaza, Sonargaon Road, Dhaka"
- },
- "BDD044404": {
-  "name": "(BS) Eastern Plaza 5",
-  "area": "DS",
-  "maps": "https://maps.app.goo.gl/p2WF7zRah1A1inFi6",
-  "facebook": "https://www.facebook.com/share/19GiZTr7NC/",
-  "tiktok": "https://www.tiktok.com/@easternplazabs5?_r=1&_t=ZS-98Bm1q5z7aP",
-  "phone": "",
-  "hours": "",
-  "closed": "",
-  "address": ""
  },
  "BDD044405": {
   "name": "(BS) AR Telecom",
@@ -1528,17 +1506,6 @@
   "closed": "Open 7 days",
   "address": "90 shahid faruq road, dhaka 1232"
  },
- "BDD044395": {
-  "name": "(BS) Gedget Valley",
-  "area": "DS",
-  "maps": "https://maps.app.goo.gl/9TDezJEtuUS6HDBcA?g_st=ac",
-  "facebook": "https://www.facebook.com/share/1BrHNXaWTz/",
-  "tiktok": "https://www.tiktok.com/@gadget.valley48?_r=1&_t=ZS-98BWRcPkPto",
-  "phone": "",
-  "hours": "",
-  "closed": "",
-  "address": ""
- },
  "BDD044396": {
   "name": "(BS) Jannat Traders",
   "area": "DS",
@@ -1637,17 +1604,6 @@
   "hours": "10:00 AM – ",
   "closed": "Open 7 days",
   "address": "beside of atibazar central jame mosjid, keranigonj, Dhaka 1320"
- },
- "BDD00072508": {
-  "name": "(BS) Masrur Mobile Center",
-  "area": "DS",
-  "maps": "https://maps.app.goo.gl/mS1SayJiQQZy6yva9?g_st=ic",
-  "facebook": "https://www.facebook.com/share/r/1BvxWsCsRP/",
-  "tiktok": "https://vt.tiktok.com/ZSXCUEyRG/",
-  "phone": "",
-  "hours": "",
-  "closed": "",
-  "address": ""
  },
  "BDD045650": {
   "name": "(Own BS) Alapon Telecom",
@@ -1879,17 +1835,6 @@
   "hours": "11:00 AM – ",
   "closed": "Tuesday closed",
   "address": "Shop -Vivo Piller booth, L-1, Bashundhara city shopping mall"
- },
- "BDD00075496": {
-  "name": "(BS) A&T Mobile Zone",
-  "area": "DC",
-  "maps": "https://maps.app.goo.gl/F6eBkBTzNUjM4TxUA?g_st=aw",
-  "facebook": "https://www.facebook.com/share/1Qa5K4SW5q/",
-  "tiktok": "https://www.tiktok.com/@at.mobile.zone?_r=1&_d=eielb2i734d7hg&sec_uid=MS4wLjABAAAAu5D5TL96yKM9SqL9zhZcCGP17JI76g7Np8U-RrQhdtoube1AOc284L-jFeI9wVPK&share_author_id=7610348563357565960&sharer_language=en&source=h5_m&u_code=dh0gclkjc0hb9d&timestamp=1784476279&user_id=6925707474047108102&sec_user_id=MS4wLjABAAAARcs_yEBeSEZIpzDiO8Stdn311EDOczgZJb81s0fm_s-TS1-nMqgCDewwI9EmIG1M&item_author_type=2&utm_source=more&utm_campaign=client_share&utm_medium=android&share_iid=7662305724320974610&share_link_id=7ba8cc75-1863-48e2-a0c9-b9bd478846b1&share_app_id=1233&ugbiz_name=ACCOUNT&social_share_type=5&share_enter_from=others_homepage&item_author_type=2&enable_checksum=1",
-  "phone": "",
-  "hours": "",
-  "closed": "",
-  "address": ""
  },
  "BDD00068534": {
   "name": "(BS) GMW",
@@ -2213,11 +2158,11 @@
  "BDD048100": {
   "name": "sadar-Hello Net (BS) - Sirajgonj,",
   "area": "RI",
-  "maps": "",
+  "maps": "https://maps.app.goo.gl/cGSQWb48CYvu5cSy7",
   "facebook": "https://www.facebook.com/profile.php?id=61588281055700",
   "tiktok": "https://www.tiktok.com/@hello.net44?_r=1&_t=ZS-98PR9ZrELQr",
   "phone": "01713-710104",
-  "hours": "10:30 AM – ",
+  "hours": "10:30 AM – 8:00 PM",
   "closed": "Friday closed",
   "address": "Anjom Plaza, Station Road, Sirajganj Sadar, Sirajganj."
  },
@@ -2582,7 +2527,7 @@
   "phone": "01890-229728",
   "hours": "10:00 AM – ",
   "closed": "Friday closed",
-  "address": "Mymensingh Road , Sarkar market  Madhupur , Tangail"
+  "address": "Mymensingh Road , Sarkar market Madhupur , Tangail"
  },
  "BDD045214": {
   "name": "(BS) ML Telecom (Mannan)",
@@ -2653,11 +2598,11 @@
  "BDD045361": {
   "name": "(BS) Akon Mobile Shop (Faruq)",
   "area": "DN",
-  "maps": "",
-  "facebook": "",
-  "tiktok": "https://www.tiktok.com/@akonmobile990?is_from_webapp=1&sender_device=pc",
+  "maps": "https://maps.app.goo.gl/cwUJcAzdNtCZft4E6",
+  "facebook": "https://www.facebook.com/profile.php?id=61592129700323",
+  "tiktok": "https://vm.tiktok.com/ZSX937aHS/",
   "phone": "01333-414459",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Open 7 days",
   "address": "149-150 Jalal Shopping Center, Ground Floor, Tongi, Gazipur."
  },
@@ -2672,47 +2617,36 @@
   "closed": "Saturday closed",
   "address": "House# 19, Block-F, Hazi Point Market, Beside Dhaka-Mymensingh Highway Road, Gazipur Chowrasta, Gazipur"
  },
- "BDD045029": {
-  "name": "(BS) Akter & Salam Telecom (Salam)",
-  "area": "DN",
-  "maps": "",
-  "facebook": "",
-  "tiktok": "https://www.tiktok.com/@akter.salam.telec?_r=1&_t=ZS-98MG77ujssZ",
-  "phone": "",
-  "hours": "",
-  "closed": "",
-  "address": ""
- },
  "BDD045055": {
   "name": "(BS) AR Telecom (Siddiq)",
   "area": "DN",
-  "maps": "",
+  "maps": "https://maps.app.goo.gl/R8tmA1DMjDPCQ5TH8",
   "facebook": "https://www.facebook.com/share/196AGCFZwh/",
   "tiktok": "https://vt.tiktok.com/ZSX9uSR5j/",
   "phone": "01789-523344",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Saturday closed",
   "address": "Anupom super market, Gazipur Chawrasta, Gazipur"
  },
  "BDD00067596": {
   "name": "(BS) Bhawal Telecom (Milon)",
   "area": "DN",
-  "maps": "",
+  "maps": "https://maps.app.goo.gl/5yCjuCH8hBxj6kFD8",
   "facebook": "https://www.facebook.com/share/1Eab1cWjuy/",
   "tiktok": "https://www.tiktok.com/@bhawal5824?_r=1&_t=ZS-98A0BuO3JyK",
   "phone": "01401-013030",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Open 7 days",
   "address": "Shahed Srity School Market, Joydevpur, Gazipur"
  },
  "BDD060266": {
   "name": "(BS) Bhuiyan Telecom (Faysal)",
   "area": "DN",
-  "maps": "",
+  "maps": "https://maps.app.goo.gl/uFCLUnGm3sj2pkiU9",
   "facebook": "https://www.facebook.com/share/1EtB1KiiqR/",
   "tiktok": "https://www.tiktok.com/@bhuiyan.telecom.bs?_r=1&_t=ZS-98ALQEAOYcq",
   "phone": "01994-382652",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Open 7 days",
   "address": "Tokiyo Tower, 3rd floor, Cherag Ali, Tongi, Gazipur."
  },
@@ -2730,165 +2664,165 @@
  "BDD045263": {
   "name": "(BS) Insaf Telecom (Shariful Alam)",
   "area": "DN",
-  "maps": "",
+  "maps": "https://maps.app.goo.gl/cDQ5u5HCXKWCtxu66",
   "facebook": "https://www.facebook.com/share/19CE5APcFN/",
   "tiktok": "https://www.tiktok.com/@insaf.telecom8?_r=1&_t=ZS-98MNn4ISaKe",
   "phone": "01723-011011",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Open 7 days",
   "address": "Shop-13, 1st floor, Hazi Yakub Ali Super Market, Mawna Chowrasta, Gazipur"
  },
  "BDD045028": {
   "name": "(BS) Islam Trading (Jahid)",
   "area": "DN",
-  "maps": "",
+  "maps": "https://maps.app.goo.gl/EKVRehD8toDtmBWn9",
   "facebook": "https://www.facebook.com/profile.php?id=61590663870384",
   "tiktok": "https://tiktok.com/@islam.vivo",
   "phone": "01714-449444",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Saturday closed",
   "address": "Anupom Super Market, Gazipur Chawrasta, Gazipur"
  },
  "BDD044826": {
   "name": "(BS) Joy Telecom (Joy)",
   "area": "DN",
-  "maps": "",
-  "facebook": "https://www.facebook.com/profile.php?id=61596663456132",
+  "maps": "https://maps.app.goo.gl/rBW24za5vVCDsMDe8",
+  "facebook": "https://www.facebook.com/share/1BqgRYvY13/",
   "tiktok": "https://www.tiktok.com/@joytelecombs?_r=1&_t=ZS-98AI5vd0CxA",
   "phone": "01737-307100",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Saturday closed",
   "address": "Jalal Shopping Complex, Board Bazar, tongi, Gazipur"
  },
  "BDD045044": {
   "name": "(BS) Mir Mobile Network- 2 (Raihan)",
   "area": "DN",
-  "maps": "",
+  "maps": "https://maps.app.goo.gl/aZ8BnBaqttFqE53D7",
   "facebook": "https://www.facebook.com/share/1JwAXCJq73/",
   "tiktok": "https://vt.tiktok.com/ZSXQmSXSv/",
   "phone": "01942-884004",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Saturday closed",
   "address": "Anupam super market Gazipur chowrasta"
  },
  "BDD045251": {
   "name": "(BS) Mobile Bank (Soriful)",
   "area": "DN",
-  "maps": "",
+  "maps": "https://maps.app.goo.gl/gVuZ6BxURxFxdD9K6",
   "facebook": "https://www.facebook.com/profile.php?id=61590859131064&mibextid=ZbWKwL",
   "tiktok": "https://www.tiktok.com/@mobile.bank.bs?_r=1&_t=ZS-98AAK7W353h",
   "phone": "01736-813209",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Open 7 days",
   "address": "2nd floor, Yakub Ali Master Tower, Mawna Chowrasta, Gazipur."
  },
  "BDD044818": {
   "name": "(BS) Mobile Store (Rahim)",
   "area": "DN",
-  "maps": "",
-  "facebook": "https://www.facebook.com/share/199UVby14T/",
-  "tiktok": "https://vt.tiktok.com/ZSX9mYfcU/",
+  "maps": "https://maps.app.goo.gl/PtH72iFgFXwrdrwF6",
+  "facebook": "https://www.facebook.com/share/1LZDTV5VGs/",
+  "tiktok": "https://www.tiktok.com/@mobile.store842?_r=1&_t=ZS-9Brk7vGyJKT",
   "phone": "01766-105360",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Saturday closed",
   "address": "Anupom super market, Gazipur Chawrasta, Gazipur"
  },
  "BDD045465": {
   "name": "(BS) Mobile Zone (Ismail) Tongi",
   "area": "DN",
-  "maps": "",
+  "maps": "https://maps.app.goo.gl/H327ESt9fD971nwR8",
   "facebook": "https://www.facebook.com/share/1DTcqFmKFd/",
   "tiktok": "https://tiktok.com/@mobile.zone.bs",
   "phone": "01777-868484",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Open 7 days",
   "address": "shop no.36, college gate, pilot market, tongi"
  },
  "BDD00072678": {
   "name": "(BS) Mobile Zone (Rasel) Mawna",
   "area": "DN",
-  "maps": "",
+  "maps": "https://maps.app.goo.gl/vMjkHkQMJPaQZnJA6",
   "facebook": "https://www.facebook.com/share/1GECBmBAnP/",
   "tiktok": "https://www.tiktok.com/@mobile.zone5600?_r=1&_t=ZS-98AQZS3xOfR",
   "phone": "01897-996744",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Open 7 days",
   "address": "Mawna Chowrasta, Sreepur, Gazipur"
  },
  "BDD00073077": {
   "name": "(BS) MS. Sayem Electronics (Billal)",
   "area": "DN",
-  "maps": "",
+  "maps": "https://maps.app.goo.gl/YKRdkihwQxdDBNG69",
   "facebook": "https://www.facebook.com/share/196gjbd1MK/",
   "tiktok": "https://www.tiktok.com/@ms..sayem.electro?_r=1&_t=ZS-98MRUX5IdK0",
   "phone": "01711-510057",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Open 7 days",
   "address": "Abdul Lotif Super Market, Monipur, Gazipur"
  },
  "BDD045062": {
   "name": "(BS) Sahara Telecom (Wasim)",
   "area": "DN",
-  "maps": "",
+  "maps": "https://maps.app.goo.gl/YsBQ882NXJxYyAGDA",
   "facebook": "https://www.facebook.com/share/1LVXB5Amhh/",
   "tiktok": "https://www.tiktok.com/@shahara.telecom0?_r=1&_t=ZS-98A4IBh4WvM",
   "phone": "01726-351392",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Saturday closed",
   "address": "Pouro market, Joydebpur railgate, Gazipur"
  },
  "BDD00075757": {
   "name": "(BS) Smart Electronics (Hamid)",
   "area": "DN",
-  "maps": "",
+  "maps": "https://maps.app.goo.gl/4eHkuxcjgLcnK4ag7",
   "facebook": "https://www.facebook.com/share/14jkKVoTx4D/",
   "tiktok": "https://www.tiktok.com/@smart.electronics213?_r=1&_t=ZS-98MZLQyR2m4",
   "phone": "01937-591889",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Open 7 days",
   "address": "Ellanga mobile market, Ellanga bus stand,Tangail"
  },
  "BDD00068574": {
   "name": "(BS) Smart Tech (Nepu)",
   "area": "DN",
-  "maps": "",
+  "maps": "https://maps.app.goo.gl/w577LTqecBLT9HSx5",
   "facebook": "https://www.facebook.com/share/1GXYvv9BwM/",
   "tiktok": "https://www.tiktok.com/@smart.tec80?_r=1&_t=ZS-98MGCbDwKgs",
   "phone": "01795-350292",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Open 7 days",
   "address": "2nd Floor, Yakub Ali Master Tower, Mawna Chawrasta, Sreepur, Gazipur"
  },
  "BDD045030": {
   "name": "(BS) Soha Telecom (Shuvo)",
   "area": "DN",
-  "maps": "",
-  "facebook": "https://www.facebook.com/share/1KFNgEutnA/",
+  "maps": "https://maps.app.goo.gl/DKLmKnHBSH4DvaDg8",
+  "facebook": "https://www.facebook.com/share/196QUYTVcE/",
   "tiktok": "https://www.tiktok.com/@soha.telecom3?_r=1&_t=ZS-989yh5y1zYD",
   "phone": "01911-288882",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Saturday closed",
   "address": "Shop: 70, Hazi Sunamuddin Waqf Astet ( 1st Floor)"
  },
  "BDD045471": {
   "name": "(BS) T&T Telecom (Khurshed)",
   "area": "DN",
-  "maps": "",
+  "maps": "https://maps.app.goo.gl/b2jFenxRUgpaBr659",
   "facebook": "https://www.facebook.com/share/1ByKkRFjdG/",
   "tiktok": "https://www.tiktok.com/@tt.telecom.bs?_r=1&_t=ZS-98MGnFnuXSO",
   "phone": "01713-606078",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Open 7 days",
   "address": "415, Tokyo Tower, Chargali, Tongi, Gazipur"
  },
  "BDD045463": {
   "name": "(BS) vivo Store Joydevpur (Milon)",
   "area": "DN",
-  "maps": "",
-  "facebook": "",
-  "tiktok": "",
+  "maps": "https://maps.app.goo.gl/PX1F8FgkP69pCifq6",
+  "facebook": "https://www.facebook.com/share/1cauRVVHAQ/",
+  "tiktok": "https://www.tiktok.com/@vivojoydevpur?_r=1&_t=ZS-98A1QJ0ilvt",
   "phone": "01909-294357",
-  "hours": "10:00 AM – ",
+  "hours": "10:00 AM – 10:00 PM",
   "closed": "Tuesday closed",
   "address": "Shahid Smrity School Market, Joydebpur, Gazipur"
  },
@@ -3035,17 +2969,6 @@
   "closed": "Open 7 days",
   "address": "Ronu Super Market Part 4 ,Konabari,Gazipur"
  },
- "BDD044942": {
-  "name": "(BS) Maa Enterprise (Faruk)",
-  "area": "DN",
-  "maps": "",
-  "facebook": "https://www.facebook.com/profile.php?id=61592234416959",
-  "tiktok": "https://www.tiktok.com/@ma.enterprise90?_r=1&_t=ZS-98PEGZTxMk0",
-  "phone": "",
-  "hours": "",
-  "closed": "",
-  "address": ""
- },
  "BDD044944": {
   "name": "(BS) Mahadi Telecom (Mokti)",
   "area": "DN",
@@ -3124,7 +3047,7 @@
   "address": "Shofipur,Kaliakoir,Gazipur"
  },
  "BDD053771": {
-  "name": "（BS）Md.Faruk如客",
+  "name": "(BS)Md.Faruk",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/nok4CSEE4xs6LbY97",
   "facebook": "https://www.facebook.com/share/19Kzuwt27u/",
@@ -3135,7 +3058,7 @@
   "address": "Kederganj bazar,Mujibnagor,Meherpur"
  },
  "BDD00072922": {
-  "name": "(BS)Monshi Alomgir蒙希 2",
+  "name": "(BS)Monshi Alomgir 2",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/eUUq874eiyWR1qHL9",
   "facebook": "https://www.facebook.com/share/1HjZavZsCS/",
@@ -3146,7 +3069,7 @@
   "address": "Abul Kashem Sarak,Borobazar Road,Chuadanga"
  },
  "BDD00077822": {
-  "name": "(BS)MD Rinku乃库",
+  "name": "(BS)MD Rinku",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/Cr4u9ftTicjzBSnRA",
   "facebook": "https://www.facebook.com/share/1ELKskRTPc/",
@@ -3157,7 +3080,7 @@
   "address": "Infront of Ankur School ,Rail bazar,Darshana"
  },
  "BDD00068702": {
-  "name": "(BS)Md Jahid Hasan贾希德",
+  "name": "(BS)Md Jahid Hasan",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/rZFDnQoF31gJV96N9",
   "facebook": "https://www.facebook.com/share/1EzSyDHTD3/",
@@ -3168,7 +3091,7 @@
   "address": "Below of Pubali Bank,Kashari Bazar,Meherpur"
  },
  "BDD00072757": {
-  "name": "(BS)Md.Rasel Ikbal 拉塞尔",
+  "name": "(BS)Md.Rasel Ikbal",
   "area": "KA",
   "maps": "https://share.google/qMfR2XFYq8hDC2aLH",
   "facebook": "https://www.facebook.com/ni.u.rasela.moba.ila.ghara?mibextid=ZbWKwL",
@@ -3179,7 +3102,7 @@
   "address": "Chengkhali Road,Jibannagor,Chuadanga"
  },
  "BDD00072909": {
-  "name": "(BS) Md.khurshid Alam库诗得",
+  "name": "(BS) Md.khurshid Alam",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/68Y93PoFrjeZDNSD8",
   "facebook": "https://www.facebook.com/share/1CTtmXUDgy",
@@ -3190,7 +3113,7 @@
   "address": "Infront of Mokbul Hossen Plaza,Powrosava Market,Jhenaidah"
  },
  "BDD00070592": {
-  "name": "(BS)MD.JAHANGIR ALAM伽莟",
+  "name": "(BS)MD.JAHANGIR ALAM",
   "area": "KA",
   "maps": "https://share.google/ssdZ9bt2NBrum3OCT",
   "facebook": "https://www.facebook.com/share/1EvGikBdcW/",
@@ -3201,7 +3124,7 @@
   "address": "Zila parishad market 2,infront of KC college,jhenaidah"
  },
  "BDD053832": {
-  "name": "（BS）MD.Nasir纳斯",
+  "name": "(BS)MD.Nasir",
   "area": "KA",
   "maps": "https://share.google/Z8gSKPVUf6jGNSttz",
   "facebook": "https://www.facebook.com/profile.php?id=61591743823872",
@@ -3212,7 +3135,7 @@
   "address": "Shar-E bangla sarak,munshi market,pairachattor,jhenaidah"
  },
  "BDD053798": {
-  "name": "(BS)S.K.Aslam Parvez阿斯拉姆",
+  "name": "(BS)S.K.Aslam Parvez",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/kN2VA7ENqnYDa8cM6",
   "facebook": "https://www.facebook.com/share/1Ctch3sFyJ/",
@@ -3223,7 +3146,7 @@
   "address": "S.I Road,Cotchadpur,Jhenaidah"
  },
  "BDD053831": {
-  "name": "（BS）Tusher舍尔",
+  "name": "(BS)Tusher",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/NifEQSoE7hYgbrdH6?g_st=ac",
   "facebook": "https://www.facebook.com/share/g/19GpjE8Tjp/",
@@ -3234,7 +3157,7 @@
   "address": "Zohura plaza,Main bus stand,kaliganj,jhenaidah"
  },
  "BDD00072523": {
-  "name": "(BS)Shokti Gaine盖恩2",
+  "name": "(BS)Shokti Gaine 2",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/HK51axDyGXx3Z5AC6",
   "facebook": "https://www.facebook.com/share/1D2SXYewQS/",
@@ -3245,7 +3168,7 @@
   "address": "Grand floor of agrani Bank,Jessore-Magura Road,Arpara,Salikha,Magura"
  },
  "BDD00072971": {
-  "name": "(BS) Hossen沙基尔",
+  "name": "(BS) Hossen",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/qCsHwJiu4vCGurbz5",
   "facebook": "https://www.facebook.com/share/1E8XbxW4TJ/",
@@ -3256,7 +3179,7 @@
   "address": "Hossen sohid sohorawordi college road,Infront of Govt. Girlas School,Magura"
  },
  "BDD053861": {
-  "name": "（BS）Babul Kumar马尔",
+  "name": "(BS)Babul Kumar",
   "area": "KA",
   "maps": "https://share.google/Moe6HGbzQezeTocui",
   "facebook": "https://www.facebook.com/share/1EYBBrR7Hk/",
@@ -3267,7 +3190,7 @@
   "address": "Hossen sohid sohorawordi college road,Magura"
  },
  "BDD00072524": {
-  "name": "(BS)Moniruzzaman Prince 莫尼",
+  "name": "(BS)Moniruzzaman Prince",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/VLR2ReTMyknNNENy8",
   "facebook": "https://www.facebook.com/princenohata?mibextid=ZbWKwL",
@@ -3278,7 +3201,7 @@
   "address": "Dolar super market,Nohata bazar,Mohammadpur,Magura"
  },
  "BDD00072803": {
-  "name": "(BS) Ajoy kumar saha阿乔",
+  "name": "(BS) Ajoy kumar saha",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/dJTEZ2YNGtZM4Rad9",
   "facebook": "https://www.facebook.com/share/1By1YqeopM/",
@@ -3289,7 +3212,7 @@
   "address": "Shyamnagar bus stand, Shyamnagar 9452, Shyamnagar Satkhira."
  },
  "BDD00072386": {
-  "name": "(BS) Md.Shafiqul islam 沙菲库尔( Satkhira)",
+  "name": "(BS) Md.Shafiqul islam (Satkhira)",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/TR7rhNkpKXP88NvRA?g_st=ac",
   "facebook": "https://www.facebook.com/share/1CuMLBq3UN/",
@@ -3300,7 +3223,7 @@
   "address": "Abdur razzak market, Nalta Road, Nalta Sharif 9441, Nalta, Satkhira."
  },
  "BDD00072908": {
-  "name": "(BS)Md Alamin Shaikh阿朗",
+  "name": "(BS)Md Alamin Shaikh",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/VnbLSFPZifwtpssG6",
   "facebook": "https://www.facebook.com/share/1EBe5NKLfr/",
@@ -3311,7 +3234,7 @@
   "address": "College Road, Kalia, Narail."
  },
  "BDD053537": {
-  "name": "(BS)Md Shirajul Islam沙软",
+  "name": "(BS)Md Shirajul Islam",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/wdgxhqy66hW1xLbJA?g_st=ac",
   "facebook": "https://www.facebook.com/share/1d4KmVPyYV/",
@@ -3322,7 +3245,7 @@
   "address": "Front of AB Bank, New Market Mor, Satkhira"
  },
  "BDD00072915": {
-  "name": "(BS)Md Ishak Sheikh伊沙克",
+  "name": "(BS)Md Ishak Sheikh",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/bqapomTQpFQDAvAj7",
   "facebook": "https://www.facebook.com/share/1C3ZKtKGqb/",
@@ -3333,7 +3256,7 @@
   "address": "Sadar Hospital Market, Narail."
  },
  "BDD00071724": {
-  "name": "(BS) Ismail Hossain 伊斯梅尔",
+  "name": "(BS) Ismail Hossain",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/N5nu2GfS3CjvgBFu5?g_st=ac",
   "facebook": "https://www.facebook.com/share/1AokR7kJTT/",
@@ -3344,7 +3267,7 @@
   "address": "Chittrar Mor, Garikhana Road, Jessore."
  },
  "BDD053361": {
-  "name": "(BS)Md Sabbir Hosain萨比尔",
+  "name": "(BS)Md Sabbir Hosain",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/ciXTuBWa2NYmbcjL8",
   "facebook": "https://www.facebook.com/share/1BgkJXyTip/",
@@ -3355,7 +3278,7 @@
   "address": "Razzak Plaza , Noapara bazar, Abhaynagar Jessore"
  },
  "BDD00072894": {
-  "name": "(BS) Md Sohag hossain索哈格",
+  "name": "(BS) Md Sohag hossain",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/LTkNJ1PF6wk7hG6f7",
   "facebook": "https://www.facebook.com/share/1CuJ7ABGSd/",
@@ -3366,7 +3289,7 @@
   "address": "Abu siddik super market , Bagachra bazar, Sharsa Jessore"
  },
  "BDD053367": {
-  "name": "(BS)Mofizur Rahman 魔菲祖",
+  "name": "(BS)Mofizur Rahman",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/eCWMzKMea2aLGiV66?g_st=ac",
   "facebook": "https://www.facebook.com/share/19nLhinDAK/",
@@ -3377,7 +3300,7 @@
   "address": "High School Gate, Noapara, Abhaynagar, Jessore"
  },
  "BDD00072913": {
-  "name": "(BS) Md Faruk Hosain 法鲁克",
+  "name": "(BS) Md Faruk Hosain",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/jhTnpk39jzfTugEx9?g_st=ac",
   "facebook": "https://www.facebook.com/share/1BvezYXPJn/",
@@ -3388,7 +3311,7 @@
   "address": "Pouro light mor, Chawgacha, Jessore."
  },
  "BDD053542": {
-  "name": "(BS)MD Ashikur Rahman阿是库尔 2",
+  "name": "(BS)MD Ashikur Rahman 2",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/PAu7MnwsCDoL72j79?g_st=ac",
   "facebook": "https://www.facebook.com/share/1HFUfacTs1/",
@@ -3398,19 +3321,8 @@
   "closed": "Friday closed",
   "address": "Songita mor, beside islami bank, Abul kashem sorok, Satkhira 9400"
  },
- "BDD053450": {
-  "name": "(BS) Md.Kamal Hossain卡迈勒",
-  "area": "KA",
-  "maps": "https://share.google/4iyzcYJHb14TLpr3u",
-  "facebook": "https://www.facebook.com/share/1LvNYfnLag/",
-  "tiktok": "https://www.tiktok.com/@hasib3687?_r=1&_t=ZS-988StnbW7Gb",
-  "phone": "",
-  "hours": "",
-  "closed": "",
-  "address": ""
- },
  "BDD053364": {
-  "name": "(BS)A.H.M Quamruzzaman全露",
+  "name": "(BS)A.H.M Quamruzzaman",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/FnYJzbx8vmXk5HWbA?g_st=aw",
   "facebook": "https://www.facebook.com/share/p/1HqRuY53kr/",
@@ -3421,7 +3333,7 @@
   "address": "Keshabpur gazir mor, Keshabpur, Jessore."
  },
  "BDD00073200": {
-  "name": "(BS) Md.Kamal Hossain卡迈勒 3",
+  "name": "(BS) Md.Kamal Hossain 3",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/p3GzXgmJ5s3Xo1Fe8?g_st=ac",
   "facebook": "https://www.facebook.com/share/1E6xe1v9e1/",
@@ -3432,7 +3344,7 @@
   "address": "32 M K Rd, Infront of city bank, City plaza road Jashore."
  },
  "BDD00070492": {
-  "name": "(BS)Anarul Islam安娜",
+  "name": "(BS)Anarul Islam",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/VDAPG3rwnPZs7mS66",
   "facebook": "https://www.facebook.com/share/1JUaNCddF4/",
@@ -3443,7 +3355,7 @@
   "address": "13 KDA Avenue Road,Tetutola Mor, Khulna"
  },
  "BDD053553": {
-  "name": "(BS)Md.Shofiqul Islam时候",
+  "name": "(BS)Md.Shofiqul Islam",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/WvUdp9iA3KW35Mjt5?g_st=ac",
   "facebook": "https://www.facebook.com/share/197dT3W94v/",
@@ -3454,7 +3366,7 @@
   "address": "Chalna Bazar 3 no Road,Dacope Khulna"
  },
  "BDD00072653": {
-  "name": "(BS)Md Nadim Reza纳迪姆",
+  "name": "(BS)Md Nadim Reza",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/YL73iQm9yZSpfR2w6",
   "facebook": "https://www.facebook.com/share/1Jjg4pqQ44/",
@@ -3465,7 +3377,7 @@
   "address": "Terokhada super market, Terokhada , khulna"
  },
  "BDD00075764": {
-  "name": "(BS)Anarul Islam安娜2",
+  "name": "(BS)Anarul Islam 2",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/PakCCZCaodJ4G6gk9",
   "facebook": "https://www.facebook.com/share/p/1DR85N8k4x/",
@@ -3476,7 +3388,7 @@
   "address": "Zila Parishad Market,Dakbangla,Khulna"
  },
  "BDD053876": {
-  "name": "(BS)MD.Rafiqul Islam(Babu)巴布",
+  "name": "(BS)MD.Rafiqul Islam(Babu)",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/kyU4rAG4L8oLVKwV6",
   "facebook": "https://www.facebook.com/share/1K52DA87KK/",
@@ -3487,7 +3399,7 @@
   "address": "Khulna Shopping Complex, 1st Floor, Khulna"
  },
  "BDD069371": {
-  "name": "(BS)Mehedi Hasan 梅黒德",
+  "name": "(BS)Mehedi Hasan",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/uA6j7Vz8kcFNnTJL7",
   "facebook": "https://www.facebook.com/reel/2098523090690616/",
@@ -3498,7 +3410,7 @@
   "address": "KDA Plaza Shop No 06, Shib Bari Morh, Sonadanga, Khulna"
  },
  "BDD066643": {
-  "name": "(BS) Mohsin Alam 莫森",
+  "name": "(BS) Mohsin Alam",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/hUwFfVRQZu1U5hvL7?g_st=ac",
   "facebook": "https://www.facebook.com/share/v/18v1VunXZn/",
@@ -3509,7 +3421,7 @@
   "address": "KDA New Market,Khulna"
  },
  "BDD053632": {
-  "name": "(BS)SK Nazmul Islam木木",
+  "name": "(BS)SK Nazmul Islam",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/SMRoFiPa1FkURfAr6",
   "facebook": "https://www.facebook.com/share/18nhVWrh5y/",
@@ -3520,7 +3432,7 @@
   "address": "KDA Shibbari mor, khulna"
  },
  "BDD00072589": {
-  "name": "(BS) Md Eafthakhar Alam Heron 苍鹭",
+  "name": "(BS) Md Eafthakhar Alam Heron",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/S9SMbHZhesTvXVzM8?g_st=ac",
   "facebook": "https://www.facebook.com/share/18bcyvmr8G/",
@@ -3531,7 +3443,7 @@
   "address": "Mosjid Market Rofik Shorok Fultola Bazar, khulna"
  },
  "BDD053636": {
-  "name": "BS)Md Tariqul Islam Rabbe拉贝",
+  "name": "(BS)Md Tariqul Islam Rabbe",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/qAvFjdX7PqEBWWqi9",
   "facebook": "https://www.facebook.com/share/1DxScykPBA/",
@@ -3542,7 +3454,7 @@
   "address": "Century Plaza, Daulatpur, Khulna #Shop No 09"
  },
  "BDD053618": {
-  "name": "(BS)Sudeb Kumar Das苏德布",
+  "name": "(BS)Sudeb Kumar Das",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/Fyq5XUwpvuazSY9W9",
   "facebook": "https://www.facebook.com/share/1Hd1qXXShb/",
@@ -3553,7 +3465,7 @@
   "address": "Kapataksha Market,Paikgacha, Khulna"
  },
  "BDD072182": {
-  "name": "(BS)Hafizur Rahman哈菲祖尔",
+  "name": "(BS)Hafizur Rahman",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/xLtEtAopDVexuPSc7",
   "facebook": "https://www.facebook.com/share/1BVgbLvYnC/",
@@ -3564,7 +3476,7 @@
   "address": "Road · Main road. Koyra Bazar, Koyra Sadar, Govt Woman College, 9290. Koyra, Khulna, Bangladesh.Bangladesh"
  },
  "BDD00072475": {
-  "name": "(BS) khairuzzanan khan 凯鲁扎南",
+  "name": "(BS) khairuzzanan khan",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/cZkrMCKfcLADrLS7A",
   "facebook": "https://www.facebook.com/share/p/19AL6FiEwV/",
@@ -3575,7 +3487,7 @@
   "address": "Kapilmuni Bazar, Paikgacha, Khulna"
  },
  "BDD053711": {
-  "name": "(BS)Sk Mahamudul Hasan Rasel 马哈穆都",
+  "name": "(BS)Sk Mahamudul Hasan Rasel",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/gjw8SouSuvHTfciS7",
   "facebook": "https://www.facebook.com/share/1PvFZswFNG/",
@@ -3586,7 +3498,7 @@
   "address": "Rahater Mor, Bagerhat"
  },
  "BDD053684": {
-  "name": "(BS)Md. Arif Billa比拉",
+  "name": "(BS)Md. Arif Billa",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/k3dFts6RrVneEtEw8",
   "facebook": "https://www.facebook.com/share/19KfBGcYnC/",
@@ -3597,7 +3509,7 @@
   "address": "Mamar Ghat, Mongla"
  },
  "BDD00075748": {
-  "name": "(BS)MD. HABIBULLAH哈比布",
+  "name": "(BS)MD. HABIBULLAH",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/wAZFqeJGCZDY2VCT9",
   "facebook": "https://www.facebook.com/share/1951VEuwe5/",
@@ -3608,7 +3520,7 @@
   "address": "Sara Bangla Road, Rayanda, Bagerhat"
  },
  "BDD00072725": {
-  "name": "(BS) Md.Monirul islam 莫尼鲁尔",
+  "name": "(BS) Md.Monirul islam",
   "area": "KA",
   "maps": "https://maps.app.goo.gl/ZULx1UUHqVFrTKjz8",
   "facebook": "https://www.facebook.com/share/1ENcf2G1qw/",
@@ -3619,7 +3531,7 @@
   "address": "Pourashava Road, Basabati Daspara Morh, Bagerhat.;Bagerhat Sadar PS; Bagerhat-9300; Bangladesh"
  },
  "BDD00071885": {
-  "name": "(BS) Faridpur Flagship Store 旗舰店",
+  "name": "(BS) Faridpur Flagship Store",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/XPA5n98Sd6NdS1Ek8?g_st=ac",
   "facebook": "https://www.facebook.com/share/1ELieBNHgn/",
@@ -3630,7 +3542,7 @@
   "address": "Janata bank mor, Faridpur Sadar, Faridpur"
  },
  "BDD00068590": {
-  "name": "(BS) Golam Morshid Khan-1 穆尔希",
+  "name": "(BS) Golam Morshid Khan-1",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/rgowwpLiMvbP51mDA?g_st=ac",
   "facebook": "https://www.facebook.com/share/1EUgc5KsN8/",
@@ -3641,7 +3553,7 @@
   "address": "Janata Bank Mor, baser mia menton Market, Faridpur City"
  },
  "BDD052953": {
-  "name": "(BS) Mostak Ahmed莫斯塔",
+  "name": "(BS) Mostak Ahmed",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/aVZ5dqbbUTiDy8tTA?g_st=ac",
   "facebook": "https://www.facebook.com/share/17twjUs6iH/",
@@ -3652,7 +3564,7 @@
   "address": "Janata Bank Mor, Shyamoli pouro Market, Jonotar Mor"
  },
  "BDD053005": {
-  "name": "(BS)Kazi Mizanur Rahman米扎尔",
+  "name": "(BS)Kazi Mizanur Rahman",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/nkPJxnpGMabKbaL17?g_st=ac",
   "facebook": "https://www.facebook.com/share/1GM7DXdXRo/",
@@ -3663,7 +3575,7 @@
   "address": "Hizi super market, rajbari"
  },
  "BDD052914": {
-  "name": "(BS)Syed Fazle Bari事业",
+  "name": "(BS)Syed Fazle Bari",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/A6VRa4zYsv8eacRz6?g_st=ac",
   "facebook": "https://www.facebook.com/share/1EfsAvcnQL/",
@@ -3674,7 +3586,7 @@
   "address": "Thana traffic more, N.S Road, Kushtia."
  },
  "BDD052983": {
-  "name": "(BS) Ripon 睿跑",
+  "name": "(BS) Ripon",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/sJXo3519n3LViJhr7?g_st=ac",
   "facebook": "https://www.facebook.com/share/1FAwyZvWKu/",
@@ -3685,7 +3597,7 @@
   "address": "New Market Bhanga Bazar Bhanga Faridpur"
  },
  "BDD00072609": {
-  "name": "(BS) Shohidul Islam 绍希杜尔",
+  "name": "(BS) Shohidul Islam",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/uJjtxvConQZDhysu6",
   "facebook": "https://www.facebook.com/share/1BUc7LPgvG/",
@@ -3696,7 +3608,7 @@
   "address": "Eidgah Mobile Market AS Muksudpur, Gopalganj-8140"
  },
  "BDD00068467": {
-  "name": "(BS) A.M.M Rokonuzzaman罗孔",
+  "name": "(BS) A.M.M Rokonuzzaman",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/nSxsBUuEuFPdBw9r6",
   "facebook": "https://www.facebook.com/share/19FYYSnCS6/",
@@ -3707,7 +3619,7 @@
   "address": "Lovely Tower, Kushtia Branch, NS Road, Kushtia"
  },
  "BDD00072970": {
-  "name": "(BS) MD.Mamunur Rahaman-02马穆努尔",
+  "name": "(BS) MD.Mamunur Rahaman-02",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/XRa3yQcqDjwXCqtK8?g_st=ac",
   "facebook": "https://www.facebook.com/share/19WFLpiN3p/",
@@ -3718,7 +3630,7 @@
   "address": "KG School More, Mamun Mobile Showroom, Kashiani, Gopalganj- 8130"
  },
  "BDD00072921": {
-  "name": "(BS) Golam Morshed Khan-2 莫希德",
+  "name": "(BS) Golam Morshed Khan-2",
   "area": "NJ",
   "maps": "https://www.google.com/maps/place/Vivo+Authorized+Nrand+Shop+Madhukhali.Golam+Morshed+Khan+02,+Sarif+market,+MadhuKhali+Bazar+bus+stand,+Madhukhali/@23.5428,89.6260772,15z/data=!4m6!3m5!1s0x39fe49006387f135:0x19e9bc4721032d62!8m2!3d23.5428!4d89.6260772!16s%2Fg%2F11mywk5xt8?g_ep=Eg1tbF8yMDI2MDcwNV8wIOC7DCoASAJQAQ%3D%3D",
   "facebook": "https://www.facebook.com/share/1EfsAvcnQL/",
@@ -3729,7 +3641,7 @@
   "address": "Madhukhali Bazar Bus Stand,Sharif Market, Madhukhali,Faridpur."
  },
  "BDD00072895": {
-  "name": "(BS)Mahamudul hasan马哈穆都",
+  "name": "(BS)Mahamudul hasan",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/cnhfx48hcazPHiGUA?g_st=ac",
   "facebook": "https://www.facebook.com/share/p/1AYmsi6NeC/",
@@ -3740,7 +3652,7 @@
   "address": "1 No rail gate, Rajbari sadar, Rajbari-7700"
  },
  "BDD00072932": {
-  "name": "(BS) Golam Morshed Khan-3 莫希德",
+  "name": "(BS) Golam Morshed Khan-3",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/MvDJjEZuhxz43gUe9",
   "facebook": "https://www.facebook.com/share/18F3F6vQWv/",
@@ -3751,7 +3663,7 @@
   "address": "Madrasa Mobile Market, Sadarpur, Faridpur Thana, Faridpur-7820"
  },
  "BDD00072914": {
-  "name": "(BS)Hasan Smart Tech哈桑",
+  "name": "(BS)Hasan Smart Tech",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/z2NuUp5aU1rNR7BN7",
   "facebook": "https://www.facebook.com/share/18z3Gw4jE1/",
@@ -3762,7 +3674,7 @@
   "address": "Shop No. 421, 422,423, 4th Floor, Zila Parishad Market, N.S Roard, Kushtia."
  },
  "BDD053068": {
-  "name": "(BS) Saju萨菊",
+  "name": "(BS) Saju",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/eFbwbpLXG8Lmn9mh6?g_st=ac",
   "facebook": "https://www.facebook.com/share/18UaSNF2EZ/",
@@ -3773,7 +3685,7 @@
   "address": "Lalon mancho, Alia madrasha road, shibchar, madaripur."
  },
  "BDD053118": {
-  "name": "(BS) Semanta Ghosh丝曼塔",
+  "name": "(BS) Semanta Ghosh",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/vQBNXFDueJUwLbpZ6",
   "facebook": "https://www.facebook.com/share/197YXdWbiq/",
@@ -3795,7 +3707,7 @@
   "address": "Puran Bazar, Main road, madaripur sadar, madaripur-7900"
  },
  "BDD00071979": {
-  "name": "(BS) Tajul Islam 塔朱尔",
+  "name": "(BS) Tajul Islam",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/MivQKo7tvvRqkZJQA",
   "facebook": "https://www.facebook.com/share/1DBrZd2sfD/",
@@ -3806,7 +3718,7 @@
   "address": "Khalek super market, palang uttar bazar, Sadar, Shariatpur"
  },
  "BDD053034": {
-  "name": "(BS）AL Mamun阿尔",
+  "name": "(BS)AL Mamun",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/Gokv1VPYjXy65j9CA",
   "facebook": "https://www.facebook.com/share/1AE1XACg1d/",
@@ -3817,7 +3729,7 @@
   "address": "Abdul Aziz complex, Tekerhat , Madaripur"
  },
  "BDD053060": {
-  "name": "(BS）MD.Almas曼丝",
+  "name": "(BS)MD.Almas",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/2ZXM5Ahmvx3F5FsaA",
   "facebook": "https://www.facebook.com/share/1KtVUmnnCb/",
@@ -3828,7 +3740,7 @@
   "address": "Amin gomosta market, Shibchar, madaripur"
  },
  "BDD053081": {
-  "name": "(BS）MD.Mozahidul哈道",
+  "name": "(BS)MD.Mozahidul",
   "area": "NJ",
   "maps": "https://share.google/xXgQHfejPlsf0lwtl",
   "facebook": "https://www.facebook.com/share/1BuyH1tDWw/",
@@ -3839,7 +3751,7 @@
   "address": "Nuruzzaman super market, chowrongi, Gopalganj"
  },
  "BDD053106": {
-  "name": "(BS）Md. Faruk Hasan法鲁科",
+  "name": "(BS)Md. Faruk Hasan",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/3jXV24mY8S6UUE929",
   "facebook": "https://www.facebook.com/share/1DwXG3A9BV/",
@@ -3850,7 +3762,7 @@
   "address": "Ghaghor Bazar, Main road , Kotalipara, Gopalganj"
  },
  "BDD053035": {
-  "name": "(BS）Rajib Sikder拉吉布",
+  "name": "(BS)Rajib Sikder",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/FjjsdYcZHNJp3aCk7",
   "facebook": "https://www.facebook.com/share/18zaJapiMN/",
@@ -3861,7 +3773,7 @@
   "address": "Puran Bazar, Main road, madaripur sadar, madaripur-7900"
  },
  "BDD00073036": {
-  "name": "(BS) Sheikh Mozahidul Islam莫扎希杜",
+  "name": "(BS) Sheikh Mozahidul Islam",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/nkRhy3PT41giqnzg8",
   "facebook": "https://www.facebook.com/share/1JReg9jp7E/",
@@ -3872,7 +3784,7 @@
   "address": "Bangobondhu sarak, lanchghat, gopalganj sadar, Gopalganj"
  },
  "BDD00072931": {
-  "name": "(BS) vivo store Shariatpur沙里亚特普尔",
+  "name": "(BS) vivo store Shariatpur",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/oobyhRz38taovfy8A?g_st=ac",
   "facebook": "https://www.facebook.com/share/1D8iXNCc26/",
@@ -3905,7 +3817,7 @@
   "address": "Shibu Market, Fatulla, Narayanganj"
  },
  "BDD053267": {
-  "name": "(BS）Eyahia Uchash Alam",
+  "name": "(BS)Eyahia Uchash Alam",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/ZWrE4JXxJ4iekXCm7?g_st=ac",
   "facebook": "https://www.facebook.com/share/1JPAB5cNS3/",
@@ -3916,7 +3828,7 @@
   "address": "Grand Hall, BB Road Cashara"
  },
  "BDD053250": {
-  "name": "(BS）Shomin karmaker",
+  "name": "(BS)Shomin karmaker",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/DT7raRtL4c9vHfts5",
   "facebook": "https://www.facebook.com/share/1Hgp4YTvW6/",
@@ -3949,7 +3861,7 @@
   "address": "Mid Town, Ukil Para, Narayanganj."
  },
  "BDD053293": {
-  "name": "(BS）Md Eyahia Alam Utchas",
+  "name": "(BS)Md Eyahia Alam Utchas",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/eeZxEFsFtVVhT74q7",
   "facebook": "https://www.facebook.com/Narayanganjvivo2",
@@ -3971,7 +3883,7 @@
   "address": "Digu Babu Bazar More, BB Road Narayanganj"
  },
  "BDD053197": {
-  "name": "(BS）MD.Pearul Haque",
+  "name": "(BS)MD.Pearul Haque",
   "area": "NJ",
   "maps": "https://maps.app.goo.gl/oThkH2K7HUmBzAv39?g_st=ac",
   "facebook": "https://www.facebook.com/share/1FzEdzcWM8/",
@@ -4197,8 +4109,8 @@
   "facebook": "https://www.facebook.com/FriendsTelecom91Bd",
   "tiktok": "https://www.tiktok.com/@friends.telecom572?_r=1&_t=ZS-98A36fhm0f9",
   "phone": "01713-581416",
-  "hours": "10:00 AM – ",
-  "closed": "",
+  "hours": "10:00 AM – 10:00 PM",
+  "closed": "Sunday closed",
   "address": "Khadiza Palace 3rd floor, Square Masterbari, Bhaluka, Mymensingh"
  },
  "BDD047554": {
@@ -4208,8 +4120,8 @@
   "facebook": "https://www.facebook.com/share/193yVUcTYT/",
   "tiktok": "https://tiktok.com/@lingkontelecom",
   "phone": "01335-174045",
-  "hours": "10:00 AM – ",
-  "closed": "",
+  "hours": "10:00 AM – 10:00 PM",
+  "closed": "Saturday closed",
   "address": "Bhaluka Bus stand (North side of the mosque), Bhaluka, Mymensingh"
  },
  "BDD047651": {
@@ -4219,9 +4131,9 @@
   "facebook": "https://www.facebook.com/share/19LFC8mhE2/",
   "tiktok": "https://www.tiktok.com/@rhrtelecom.bd?_r=1&_t=ZS-98A2uz9m3Iw",
   "phone": "01914-187392",
-  "hours": "10:00 AM – ",
-  "closed": "",
-  "address": "AL-MODINA SHOPING COMPLEX, SEED STORE BAZAR,  BHALUKA, MYMENSINGH."
+  "hours": "10:00 AM – 10:00 PM",
+  "closed": "Saturday closed",
+  "address": "AL-MODINA SHOPING COMPLEX, SEED STORE BAZAR, BHALUKA, MYMENSINGH."
  },
  "BDD00068081": {
   "name": "(BS)Mafique Telecom",
@@ -4265,7 +4177,7 @@
   "phone": "01712-088419",
   "hours": "10:00 AM – ",
   "closed": "Friday closed",
-  "address": "Kakoli  complex, Sherpur Town"
+  "address": "Kakoli complex, Sherpur Town"
  },
  "BDD00075903": {
   "name": "(BS) Nayeem Telecom 2",
@@ -4366,17 +4278,6 @@
   "closed": "Friday closed",
   "address": "Durgapur ukilpara"
  },
- "BDD047604": {
-  "name": "(BS) Shimu telecom",
-  "area": "MN",
-  "maps": "",
-  "facebook": "",
-  "tiktok": "",
-  "phone": "",
-  "hours": "",
-  "closed": "",
-  "address": ""
- },
  "BDD00071864": {
   "name": "Sadar-vivo Flagship Store (BS)",
   "area": "RR",
@@ -4386,7 +4287,7 @@
   "phone": "01840-451152",
   "hours": "10:00 AM – ",
   "closed": "Friday closed",
-  "address": "Buti babur more, munsipara,  Sadar Dinajpur"
+  "address": "Buti babur more, munsipara, Sadar Dinajpur"
  },
  "BDD00068348": {
   "name": "Sundarganj-Bappy Telecom (BS)",
@@ -4520,17 +4421,6 @@
   "closed": "Friday closed",
   "address": "Batar More, Below Nagorik Hospital Nilphamari-5300"
  },
- "BDD048583": {
-  "name": "Sadar-Ayat Phone point-(BS)",
-  "area": "RR",
-  "maps": "https://maps.app.goo.gl/coKf4kjwzodoejD38",
-  "facebook": "https://www.facebook.com/share/1EmcbHfZRs/",
-  "tiktok": "https://www.tiktok.com/@vivobrandshopnilp?_r=1&_t=ZS-98NaKrKKSF3",
-  "phone": "",
-  "hours": "",
-  "closed": "",
-  "address": ""
- },
  "BDD048157": {
   "name": "Boda-North Gate Vivo Brand Shop (BS)",
   "area": "RR",
@@ -4606,50 +4496,50 @@
   "phone": "01705-987246",
   "hours": "10:00 AM – ",
   "closed": "Friday closed",
-  "address": "Ranisonkil Bondor oposit of sonali  Bank"
+  "address": "Ranisonkil Bondor oposit of sonali Bank"
  },
  "BDD044328": {
-  "name": "Dohar Enterprise 2 (A.B.M. Fahad)",
+  "name": "Dohar Enterprise 2",
   "area": "DS",
-  "maps": "",
-  "facebook": "",
-  "tiktok": "",
-  "phone": "",
-  "hours": "",
-  "closed": "",
-  "address": ""
+  "maps": "https://maps.app.goo.gl/sAKVFgA9P9vbsF5w7?g_st=ac",
+  "facebook": "https://www.facebook.com/share/1CT7gXnDnr/",
+  "tiktok": "https://www.tiktok.com/@bs.dohar.enterpri?_r=1&_t=ZS-98A9GrpFRXI",
+  "phone": "01301-974151",
+  "hours": "10:00 AM – 10:00 PM",
+  "closed": "Open 7 days",
+  "address": "Dohar joypara Dhaka"
  },
  "BDD00077874": {
-  "name": "Symun (Md. Antor Hossen)",
+  "name": "(BS) Mobile Point",
   "area": "KA",
   "maps": "",
   "facebook": "",
-  "tiktok": "",
-  "phone": "",
-  "hours": "",
-  "closed": "",
-  "address": ""
+  "tiktok": "https://www.tiktok.com/@humayon535?_r=1&_t=ZS-9C4md3j8aEm",
+  "phone": "01705-303752",
+  "hours": "9:30 AM – 9:00 PM",
+  "closed": "Friday closed",
+  "address": "Below of Janata Bank, Shimakhali Bazar, Magura"
  },
  "BDD00072461": {
-  "name": "Fabiha Telecom (Md Maruf Islam)",
+  "name": "Fabiha Telecom",
   "area": "BL",
-  "maps": "",
-  "facebook": "",
-  "tiktok": "",
-  "phone": "",
-  "hours": "",
-  "closed": "",
-  "address": ""
+  "maps": "https://maps.app.goo.gl/rohz9QWDqkPNC2z78",
+  "facebook": "https://www.facebook.com/share/1ceW8tDWHX/",
+  "tiktok": "https://www.tiktok.com/@vivoflagshipstorebhola?_r=1&_t=ZS-98BUtcF17fY",
+  "phone": "01711-152759",
+  "hours": "10:00 AM – 10:00 PM",
+  "closed": "Friday closed",
+  "address": "Jahanara Arcade, (Opposite of habib medical) Bhola Sadar."
  },
  "BDD44375": {
-  "name": "Tech Island (A.B.M. Fahad)",
+  "name": "Tech Island",
   "area": "DS",
-  "maps": "",
-  "facebook": "",
-  "tiktok": "",
-  "phone": "",
-  "hours": "",
-  "closed": "",
-  "address": ""
+  "maps": "https://share.google/wHCRfCY7PHS7aUut8",
+  "facebook": "https://www.facebook.com/share/1CeSFzUUxR/",
+  "tiktok": "https://tiktok.com/@asrafulislam187",
+  "phone": "01993-999675",
+  "hours": "11:00 AM – 9:00 PM",
+  "closed": "Open 7 days",
+  "address": "Jatrabari, sohid faruk road, rahman plaza market, Dhaka"
  }
 }
